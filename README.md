@@ -1,4 +1,4 @@
-# HR-Attrition-Dashboard# 📊 HR Attrition Dashboard | Microsoft Excel
+# HR Attrition Dashboard | Microsoft Excel
 
 An interactive **HR Attrition Dashboard** built entirely in **Microsoft Excel** to analyze employee turnover, workforce demographics, and organizational trends. The dashboard transforms raw HR data into meaningful business insights using **Power Query**, **Advanced Excel Formulas**, **Pivot Tables**, **Pivot Charts**, and interactive dashboard elements.
 
