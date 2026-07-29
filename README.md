@@ -72,8 +72,6 @@ This dashboard helps answer important HR questions, including:
 - Shapes & Icons
 - Custom Number Formatting
 
----
-
 #  Excel Skills Demonstrated
 
 ### Data Preparation
